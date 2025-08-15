@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukund Gupta - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Mukund's Portfolio</a>
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#achieve">Achievements</a>
+            <a href="#proj">Projects</a>
+            <a href="#contact">Contact Me</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I am</h1>
+            <h1><span>Mukund Gupta</span></h1>
+            <h3>And I am a passionate <span id="multiple-text"></span></h3><br>
+            <p>Currently pursuing B.Tech in Computer Science & Engineering from Birla Institute of Technology Mesra, Ranchi.</p>
+            <div class="social-media">
+                <a href="https://in.linkedin.com/in/mukund-gupta-" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/mukundgupta72" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="home-img">
+            <img src="MG_RB.png" alt="">
+        </div>
+    </section>
+    
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="MG_WB.png" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <!-- <h3>Web Develpoer</h3> -->
+            <p>I am deeply interested in technology, with a strong focus on Data Structures & Algorithms and Competitive Programming, which have significantly enhanced my problem-solving abilities.</p>
+            <p>Beyond the technical domain, I am passionate about the stock market, a pursuit that has honed my analytical skills.</p>
+            <p>I am eager to collaborate and grow alongside like-minded individuals, leveraging shared knowledge and experiences to achieve greater success.</p>
+            <!-- <a href="#" class="btn">Read More</a> -->
+        </div>
+    </section>
+
+    <section class="achieve" id="achieve">
+        <h2 class="heading">My <span>Achievements</span></h2>
+        <div class="achieve-container">
+            <div class="achieve-box">
+                <i class="fa-solid fa-award"></i>
+                <h3>Student of The Year 2022-23</h3>
+                <p>Received award in recognition of academic excellence, participation in extracurricular activities and significant contributions to the school community.</p>
+                <a href="StudentOfTheYear.jpg" target="_blank" class="btn">Click Here</a>
+            </div>
+            <div class="achieve-box">
+                <i class="fa-solid fa-star"></i>
+                <h3>CBSE Expression Series</h3>
+                <p>Certificate of Merit along with Cash Award from CBSE for Meritorious Performance in the CBSE Expression Series.(National Level Competition)</p>
+                <a href="CBSEExpSeries.jpg" target="_blank" class="btn">Click Here</a>
+            </div>
+            <div class="achieve-box">
+                <i class="fa-solid fa-trophy"></i>
+                <h3>Senior All Rounder Award</h3>
+                <p>Received award for Secondary Section for being the recipient of 5 Awards for the Session 2019-20 that includes Scholastic Proficiency Award, All Rounder Award, Subject Highest in Mathematics, Science and Social Studies.</p>
+                <a href="AllRounderSenior.jpg" target="_blank" class="btn">Click Here</a>
+            </div>
+            <div class="achieve-box">
+                <i class="fa-solid fa-medal"></i>
+                <h3>Prabhat Khabar Pratibha Samman 2023</h3>
+                <p>Received the award for being the School Topper & City Topper (Rank 7) in 12th CBSE (AISSCE) BOARD Exams.</p>
+                <a href="PrabhatKhabar.jpg" target="_blank" class="btn">Click Here</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="proj" id="proj">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="proj-container">
+            <div class="proj-box">
+                <img src="2.jpg" alt="">
+                <div class="proj-layer">
+                    <h4>My Portfolio</h4>
+                    <p>Created a responsive and visually appealing portfolio using modern web technologies like HTML, CSS, and JavaScript to showcase projects and professional achievements.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            
+            <div class="proj-box">
+                <img src="achievebg.jpg" alt="">
+                <div class="proj-layer">
+                    <h4>Achievements & Hobbies Page</h4>
+                    <p>Created a responsive and visually appealing Achievements & Hobbies Page using  HTML, CSS, and JavaScript to showcase my achievements and hobbies.</p>
+                    <a href="https://achievements-mg.netlify.app/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            
+            <div class="proj-box">
+                <img src="finance.jpg" alt="">
+                <div class="proj-layer">
+                    <h4>FinMate</h4>
+                    <h3>Your Expense Tracking Partner</h3>
+                    <p>Built a user-friendly expense tracker to help users manage budgets, track expenses and analyze spending patterns effectively.</p>
+                    <a href="#" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="28f94bff-787c-4b68-8a30-82f6031bb5bb">
+            <input type="hidden" name="from_name" value="Mukund Portfolio">
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name">
+                <input type="email" name="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" name="number" placeholder="Mobile Number">
+                <input type="text" name="subject" placeholder="Email Subject">
+            </div>
+            <textarea name="message" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 by Mukund Gupta | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll Reveal JS -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script> 
+    <!-- keep main js file at last -->
+    <script src="script.js"></script>
+</body>
+</html>
